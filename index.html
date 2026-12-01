@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZYFLIX — The Origins of ZYFLIXV1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="home" class="hero-section">
+    <!-- Background Image & Warm Charcoal, Tortoiseshell Amber & Cream Gradients -->
+    <div class="hero-backdrop" aria-hidden="true">
+      <img
+        src="assets/origins-bg.jpg"
+        alt="The Origins of ZYFLIXV1 Background"
+        class="hero-bg-img"
+      />
+      <div class="hero-gradient-left"></div>
+      <div class="hero-gradient-bottom"></div>
+      <div class="hero-emerald-glow"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Top Bar: Original ZYFLIX Logo (White Z + Photo Color Palette) + Soundtrack Toggle -->
+      <div class="hero-top-header">
+        <div class="brand-bar">
+          <a href="#home" class="zytify-series-badge brand-lockup-link" aria-label="ZYFLIX Home">
+            <span class="zytify-n-mark" aria-hidden="true">Z</span>
+            <span class="zytify-wordmark">ZYFLIX</span>
+          </a>
+
+          <div class="soundtrack-player-dock" role="region" aria-label="Site Soundtrack Player">
+            <button
+              type="button"
+              id="soundtrackToggle"
+              class="soundtrack-toggle"
+              aria-pressed="false"
+              aria-label="Toggle Agaw-Dilim by Zild On or Off"
+            >
+              <span class="eq-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </span>
+              <span class="track-info" id="trackInfoBox">
+                <span class="track-title" id="trackTitle">AGAW-DILIM</span>
+                <span class="track-artist" id="trackArtist">ZILD</span>
+              </span>
+              <span class="toggle-pill" aria-hidden="true">
+                <span class="toggle-knob"></span>
+                <span class="toggle-text" id="musicToggleText">OFF</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Dual Audio Elements for Smooth Fade-In, Fade-Out & Seamless Crossfade Looping -->
+          <audio id="bgMusicA" preload="auto" src="assets/agaw-dilim.aac"></audio>
+          <audio id="bgMusicB" preload="auto"></audio>
+        </div>
+      </div>
+
+      <!-- Main Hero Content (Exact Original ZYFLIX Typography & Layout) -->
+      <div class="hero-content">
+        <div class="title-row">
+          <h1 class="main-title">THE ORIGINS OF ZYFLIXV1</h1>
+          <button
+            type="button"
+            id="playTriggerBtn"
+            class="play-trigger"
+            title="Play or Pause Soundtrack"
+            aria-label="Play or Pause Soundtrack"
+          >
+            <span class="play-triangle"></span>
+          </button>
+        </div>
+
+        <div class="title-dots" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+
+        <!-- Exact Metadata Badges Matching Original Homepage -->
+        <div class="meta-row">
+          <span class="meta-rate">100% Rate</span>
+          <span class="meta-year">2008</span>
+          <span class="meta-badge">TV-MA</span>
+          <span class="meta-seasons">17 Seasons</span>
+          <span class="meta-badge">HD</span>
+          <span class="meta-badge">5.5</span>
+        </div>
+
+        <!-- Sub-Headline -->
+        <h2 class="sub-headline">Season 18 Coming Next Month</h2>
+
+        <!-- Step-by-Step Website Guide Using Roman Numerals & Original Homepage Typography -->
+        <ol class="welcome-copy guide-numeral-list" aria-label="How to Explore the Official ZYFLIX Website">
+          <li>
+            <span class="roman-numeral">I.</span>
+            <span>OPEN THE OFFICIAL SITE AND PLAY THE SONG ON THE TOP-LEFT CORNER.</span>
+          </li>
+          <li>
+            <span class="roman-numeral">II.</span>
+            <span>SCROLL OR USE THE BOXES TO BE TRANSPORTED STRAIGHT TO THE PAGE YOU WANT TO SEE.</span>
+          </li>
+          <li>
+            <span class="roman-numeral">III.</span>
+            <span>CLICK THE PICTURES TO SEE A ZOOMED-IN LOOK, AND CLICK MORE INFO TO SEE MORE INFORMATION.</span>
+          </li>
+          <li>
+            <span class="roman-numeral">IV.</span>
+            <span>AFTER YOU ARE DONE, TRY DARK MODE&mdash;IT FEATURES MORE INFO ABOUT ME WITH THE SAME CONTENT AND A COMPLETELY DIFFERENT VIBE.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </header>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,529 @@
+/* =========================================================
+   ZYFLIX — THE ORIGINS OF ZYFLIXV1 (Homepage Embed Demo v5)
+   Exact Original ZYFLIX Fonts, White [Z] Logo & Clean Layout
+   with Color Palette Sampled from Keigo.jpeg:
+   Deep Charcoal (#0c0b0f / #121117), Washed Charcoal (#333436),
+   Tortoiseshell Amber-Bronze (#9f6845 / #d49b6a),
+   Khaki Tan (#aba6a0) & Vintage Bass Cream (#e8dece)
+   ========================================================= */
+
+:root {
+  --bg-obsidian: #0c0b0f;
+  --bg-deep: #121117;
+  --emerald-dark: #252226;
+  --emerald-mid: #333436;
+  --emerald-glow: #d49b6a;
+  --rate-green: #d49b6a;
+  --accent-bronze: #9f6845;
+  --play-red: #d49b6a;
+  --text-white: #ffffff;
+  --text-silver: #d4cec6;
+  --text-muted: #9a948e;
+  --cream-light: #e8dece;
+  --khaki-tan: #aba6a0;
+  --border-subtle: rgba(232, 222, 206, 0.16);
+  --border-emerald: rgba(212, 155, 106, 0.55);
+  --font-display: 'Montserrat', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-white);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================================
+   HOMEPAGE HERO SECTION
+   ========================================================= */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background: radial-gradient(circle at 72% 32%, rgba(159, 104, 69, 0.24), transparent 55%),
+              linear-gradient(180deg, #0c0b0f 0%, #15141a 100%);
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-bg-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  filter: contrast(1.05) brightness(0.88);
+}
+
+.hero-gradient-left {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #0c0b0f 0%,
+    #0c0b0f 35%,
+    rgba(12, 11, 15, 0.92) 48%,
+    rgba(18, 17, 23, 0.42) 66%,
+    rgba(12, 11, 15, 0.1) 100%
+  );
+}
+
+.hero-gradient-bottom {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 11, 15, 0.38) 0%,
+    rgba(12, 11, 15, 0) 35%,
+    rgba(12, 11, 15, 0.74) 76%,
+    #0c0b0f 100%
+  );
+}
+
+.hero-emerald-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 52% 28%, rgba(212, 155, 106, 0.15), transparent 50%);
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2.2rem 3.5rem 2.8rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* =========================================================
+   ORIGINAL ZYFLIX LOGO (WHITE Z + PHOTO COLOR PALETTE)
+   & SOUNDTRACK TOGGLE
+   ========================================================= */
+.hero-top-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.brand-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.78rem;
+}
+
+.zytify-series-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+/* Pure White Z on Keigo.jpeg Tortoiseshell Amber-Bronze & Charcoal Gradient */
+.zytify-n-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #c78b5e 0%, #9f6845 52%, #333436 100%);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-shadow: 0 1px 4px rgba(12, 11, 15, 0.45);
+  box-shadow: 0 2px 12px rgba(159, 104, 69, 0.55);
+  flex-shrink: 0;
+}
+
+.zytify-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.1vw, 1.85rem);
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  color: var(--cream-light);
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.brand-lockup-link:hover .zytify-wordmark {
+  color: var(--text-white);
+  text-shadow: 0 0 18px rgba(212, 155, 106, 0.48);
+}
+
+.soundtrack-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.52rem 0.85rem 0.52rem 0.8rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(212, 155, 106, 0.36);
+  background: linear-gradient(135deg, rgba(18, 17, 23, 0.9) 0%, rgba(51, 52, 54, 0.58) 100%);
+  backdrop-filter: blur(10px);
+  color: var(--text-white);
+  font-family: var(--font-display);
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.soundtrack-toggle:hover,
+.soundtrack-toggle:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--emerald-glow);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.78), 0 0 18px rgba(212, 155, 106, 0.3);
+  outline: none;
+}
+
+.soundtrack-toggle.is-on {
+  border-color: var(--cream-light);
+  background: linear-gradient(135deg, rgba(28, 22, 20, 0.94) 0%, rgba(159, 104, 69, 0.68) 100%);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.82), 0 0 22px rgba(212, 155, 106, 0.4);
+}
+
+/* Equalizer Bars */
+.eq-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 14px;
+  width: 15px;
+  flex-shrink: 0;
+}
+
+.eq-bars span {
+  display: block;
+  width: 2.5px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--khaki-tan);
+  transition: height 0.25s ease, background 0.25s ease;
+}
+
+.eq-bars span:nth-child(2) { height: 7px; }
+.eq-bars span:nth-child(3) { height: 5px; }
+.eq-bars span:nth-child(4) { height: 6px; }
+
+@keyframes eqPulse {
+  0%, 100% { height: 4px; }
+  50% { height: 14px; }
+}
+
+.soundtrack-toggle.is-on .eq-bars span {
+  background: var(--cream-light);
+  animation: eqPulse 0.85s ease-in-out infinite;
+}
+
+.soundtrack-toggle.is-on .eq-bars span:nth-child(1) { animation-delay: 0s; }
+.soundtrack-toggle.is-on .eq-bars span:nth-child(2) { animation-delay: 0.2s; }
+.soundtrack-toggle.is-on .eq-bars span:nth-child(3) { animation-delay: 0.4s; }
+.soundtrack-toggle.is-on .eq-bars span:nth-child(4) { animation-delay: 0.15s; }
+
+/* Track Label */
+.track-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.15;
+}
+
+.track-title {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--text-white);
+  text-transform: uppercase;
+}
+
+.track-artist {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--khaki-tan);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.soundtrack-toggle.is-on .track-artist {
+  color: var(--cream-light);
+}
+
+/* ON / OFF Switch Pill */
+.toggle-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 56px;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: rgba(12, 11, 15, 0.85);
+  border: 1px solid rgba(232, 222, 206, 0.22);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.toggle-knob {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--khaki-tan);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.toggle-text {
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--khaki-tan);
+  margin-left: 5px;
+  transition: color 0.3s ease;
+}
+
+.soundtrack-toggle.is-on .toggle-pill {
+  background: rgba(212, 155, 106, 0.2);
+  border-color: var(--cream-light);
+}
+
+.soundtrack-toggle.is-on .toggle-knob {
+  background: var(--cream-light);
+  box-shadow: 0 0 8px rgba(232, 222, 206, 0.78);
+}
+
+.soundtrack-toggle.is-on .toggle-text {
+  color: var(--cream-light);
+}
+
+/* =========================================================
+   MAIN HERO TYPOGRAPHY & METADATA (Exact Original Styling)
+   ========================================================= */
+.hero-content {
+  max-width: 650px;
+  margin: auto 0 2.2rem;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.main-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.1vw, 3.55rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  color: var(--text-white);
+  text-transform: uppercase;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.65);
+}
+
+.play-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+  flex-shrink: 0;
+}
+
+.play-triangle {
+  display: block;
+  width: 0;
+  height: 0;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-left: 24px solid var(--play-red);
+  filter: drop-shadow(0 0 10px rgba(212, 155, 106, 0.5));
+}
+
+.play-trigger:hover,
+.play-trigger:focus-visible {
+  transform: scale(1.18) translateX(3px);
+  filter: brightness(1.15);
+  outline: none;
+}
+
+.title-dots {
+  display: flex;
+  gap: 6px;
+  margin: 0.35rem 0 0.85rem 62%;
+}
+
+.title-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(171, 166, 160, 0.45);
+}
+
+.title-dots span:nth-child(1) {
+  background: var(--emerald-glow);
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.05rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.meta-rate {
+  color: var(--rate-green);
+  font-weight: 700;
+}
+
+.meta-year,
+.meta-seasons {
+  color: var(--text-silver);
+  font-weight: 500;
+}
+
+.meta-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.14rem 0.48rem;
+  border: 1px solid rgba(232, 222, 206, 0.36);
+  border-radius: 3px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--cream-light);
+  background: rgba(232, 222, 206, 0.05);
+}
+
+.sub-headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1.55vw, 1.35rem);
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.01em;
+}
+
+/* Exact Original Welcome Copy Font & Styling with Roman Numerals (I. - IV.) */
+.welcome-copy {
+  font-family: var(--font-body);
+  font-size: clamp(0.86rem, 1.02vw, 0.98rem);
+  line-height: 1.58;
+  color: var(--cream-light);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-weight: 500;
+  max-width: 610px;
+}
+
+.guide-numeral-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.guide-numeral-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.roman-numeral {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--rate-green);
+  min-width: 1.9rem;
+  flex-shrink: 0;
+  letter-spacing: 0.04em;
+}
+
+/* =========================================================
+   RESPONSIVE LAYOUT
+   ========================================================= */
+@media (max-width: 960px) {
+  .hero-bg-img {
+    width: 100%;
+    opacity: 0.62;
+  }
+
+  .hero-gradient-left {
+    background: linear-gradient(
+      90deg,
+      rgba(12, 11, 15, 0.92) 0%,
+      rgba(12, 11, 15, 0.76) 55%,
+      rgba(12, 11, 15, 0.42) 100%
+    );
+  }
+
+  .hero-container {
+    padding: 1.8rem 2rem 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-container {
+    padding: 1.4rem 1.25rem 2rem;
+  }
+
+  .title-dots {
+    margin-left: 0;
+  }
+
+  .play-trigger {
+    width: 34px;
+    height: 34px;
+  }
+
+  .play-triangle {
+    border-top-width: 11px;
+    border-bottom-width: 11px;
+    border-left-width: 19px;
+  }
+}
